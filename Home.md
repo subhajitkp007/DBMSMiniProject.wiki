@@ -27,7 +27,7 @@ Learn to devlop website , connect to database from the website and perform vario
  click clone or download > download Zip 
  or use following the command
 ```
-git clone git@github.com:subhajitkp007/DBMSMiniProject.git
+git clone https://github.com/subhajitkp007/DBMSMiniProject.git
 ```
 DBMSMiniProject-master.zip file will be downloaded.
 Unzip the files. Rename your folder as **DBMSMiniProject**.
