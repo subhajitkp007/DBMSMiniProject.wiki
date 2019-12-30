@@ -1,3 +1,4 @@
+## Current status 
 * [x] completed
 ## Contents
 * [Introduction](#Introduction)
@@ -24,8 +25,10 @@ Learn to devlop website , connect to database from the website and perform vario
 ---
 # Instructions
 ### Download the project to your machine:
- click clone or download > download Zip 
- or use following the command
+ ```
+click clone or download > download Zip 
+```
+ or use following the command on git bash
 ```
 git clone https://github.com/subhajitkp007/DBMSMiniProject.git
 ```
@@ -37,8 +40,9 @@ Open XAMPP control Panel start Apache and MySql.
 
 ### Import Database
 Open XAMPP control panel click on the admin button of MySql.You will be redirected to [phpMyadmin](http://localhost/phpmyadmin/) 
+```
 Click new > database name will be "company" > create > Import > choose file > select project file location/Database/company.sql > Go  > Import has been successfully finished.
-
+```
 #### Congratulations you have succesfully imported the database.
 
 ### Run the Project
